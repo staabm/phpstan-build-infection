@@ -1,0 +1,33 @@
+composer.json
+  s_c1c2df48fa3b88::t_4467d5093493f9 9,17
+.github/actions/setup-php/action.yml
+  s_c1c2df48fa3b88::t_4467d5093493f9 32,34-37
+  s_c1c2df48fa3b88::t_9c2c01af06f45a 27,31,33
+.github/workflows/build.yml
+  s_c1c2df48fa3b88::t_fc721862deb72c 225-229
+  s_c1c2df48fa3b88::t_9c2c01af06f45a 215
+  s_c1c2df48fa3b88::t_4467d5093493f9 214,216-224,230-231
+  s_c1c2df48fa3b88::t_cfc8674c0453b7 232
+README.md
+  s_c1c2df48fa3b88::t_4467d5093493f9 85-88,90,93-94
+  s_c1c2df48fa3b88::t_9c2c01af06f45a 91-92
+  s_c1c2df48fa3b88::t_fc721862deb72c 89
+composer.lock
+  s_c1c2df48fa3b88::t_d8f9c31e67017c 7,95-96,175-176,242-313,375-376,431-432,498-499,555-556,560,564,568-569,576,591,685,697-698,751-752,827-828,901-902,960-961,1039-1040,1088-1089,1142-1143,1193-1194,1198,1202,1206-1207,1265,1273-1274,1337-1338,1402-1403,1471-1472,1539-1540,1638-1639,1710-1711,1715,1719,1723-1724,1761,1781-1782,1850-1851,1934-1935,2017-2018,2103-2104,2189-2190,2270-2271,2336-2337,2424-2425,2516-2517,2660-2661,2727-2728,4668
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0554b0519ebabdfaf5cff3d3986780df007e6cb5",
+  "prompts": {},
+  "sessions": {
+    "s_c1c2df48fa3b88": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "fa787d21-e025-437b-9af9-6ef827b5fcbe",
+        "model": "unknown"
+      },
+      "human_author": "Markus Staab <markus.staab@redaxo.de>"
+    }
+  }
+}
