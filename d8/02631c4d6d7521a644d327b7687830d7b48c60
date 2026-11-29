@@ -1,0 +1,21 @@
+README.md
+  s_c1c2df48fa3b88::t_1c472ec1e98a01 91-92
+.github/workflows/tests.yml
+  s_c1c2df48fa3b88::t_1c472ec1e98a01 16-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d802631c4d6d7521a644d327b7687830d7b48c60",
+  "prompts": {},
+  "sessions": {
+    "s_c1c2df48fa3b88": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "fa787d21-e025-437b-9af9-6ef827b5fcbe",
+        "model": "unknown"
+      },
+      "human_author": "Markus Staab <markus.staab@redaxo.de>"
+    }
+  }
+}
